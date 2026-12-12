@@ -266,5 +266,5 @@ global-retail-sales-analysis/
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/your-profile)
+- [LinkedIn](https://www.linkedin.com/in/mitadrudeb/)
 - [GitHub](https://github.com/mitadrudeb)
